@@ -27,7 +27,3 @@ The two clearest outliers are Kroger and Target. Kroger's latest year was depres
 ## Why valuations diverge
 
 Companies with near-identical business models trade at very different multiples, and the gap tracks growth durability, not current margins. Costco (40x EV/EBIT) and Walmart (34x) command large premiums — Costco for ~90% membership renewal and consistent mid-single-digit growth, Walmart for a credible reacceleration through e-commerce, advertising, and automation. Target trades cheapest (15x) precisely because its sales are declining. The market is paying for predictability and durable growth, and discounting the names that lack it.
-
-## Caveats and next steps
-
-The data is standardized from filings, so a few line items are grouped (Kroger's and Target's separately-reported depreciation sits inside operating expenses). Fiscal years are not calendar-aligned — the clubs close in August, the rest in January/February — so growth comparisons are directional. Two refinements would strengthen the analysis: normalizing Kroger's earnings to a mid-cycle margin before drawing valuation conclusions, and rebuilding one company directly from its 10-K to verify the standardized figures. A simple DCF on Costco would test whether the premium multiple is justified by cash flows.
